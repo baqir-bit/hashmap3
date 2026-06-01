@@ -1,0 +1,6 @@
+The quick brown fox jumps over the lazy dog.
+The dog did not mind, because the dog was sleeping.
+
+Foxes are quick, but are they quicker than a dog?
+Hello world! Welcome to the Java dictionary program.
+This is a test. Just a test!
